@@ -1,0 +1,593 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Worksheet 7: Elements and Applications</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #11998e 0%, #38ef7d 100%);
+            min-height: 100vh;
+            padding: 20px;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            background: white;
+            border-radius: 10px;
+            box-shadow: 0 10px 40px rgba(0,0,0,0.3);
+            overflow: hidden;
+        }
+
+        header {
+            background: linear-gradient(135deg, #11998e 0%, #38ef7d 100%);
+            color: white;
+            padding: 30px;
+            text-align: center;
+        }
+
+        header h1 {
+            font-size: 2.5em;
+            margin-bottom: 10px;
+        }
+
+        .content {
+            padding: 40px;
+        }
+
+        .section {
+            margin-bottom: 40px;
+        }
+
+        .section h2 {
+            color: #00897b;
+            border-bottom: 3px solid #00897b;
+            padding-bottom: 10px;
+            margin-bottom: 20px;
+            font-size: 1.8em;
+        }
+
+        .element-card {
+            background: #e0f2f1;
+            border: 2px solid #00897b;
+            padding: 20px;
+            margin-bottom: 15px;
+            border-radius: 5px;
+        }
+
+        .element-card h3 {
+            color: #004d40;
+            margin-bottom: 10px;
+            font-size: 1.2em;
+        }
+
+        .element-card p {
+            margin: 8px 0;
+            line-height: 1.6;
+        }
+
+        .element-card strong {
+            color: #00695c;
+        }
+
+        .exercise {
+            background: #fff9e6;
+            border: 2px solid #ffc107;
+            padding: 20px;
+            margin-bottom: 20px;
+            border-radius: 5px;
+        }
+
+        .exercise h3 {
+            color: #ff9800;
+            margin-bottom: 15px;
+        }
+
+        .question {
+            margin-bottom: 20px;
+            padding: 15px;
+            background: white;
+            border-radius: 5px;
+            border-left: 4px solid #ff9800;
+        }
+
+        .question-number {
+            font-weight: bold;
+            color: #00897b;
+            margin-bottom: 8px;
+        }
+
+        .question-text {
+            margin-bottom: 12px;
+            line-height: 1.6;
+        }
+
+        .answer-btn {
+            background: #00897b;
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 1em;
+            transition: background 0.3s;
+        }
+
+        .answer-btn:hover {
+            background: #004d40;
+        }
+
+        .answer-box {
+            margin-top: 10px;
+            padding: 15px;
+            background: #e8f5e9;
+            border-left: 4px solid #4caf50;
+            border-radius: 5px;
+            display: none;
+            line-height: 1.6;
+        }
+
+        .answer-box.show {
+            display: block;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 20px 0;
+        }
+
+        table th, table td {
+            border: 1px solid #ddd;
+            padding: 12px;
+            text-align: left;
+        }
+
+        table th {
+            background: #00897b;
+            color: white;
+        }
+
+        table tr:nth-child(even) {
+            background: #f9f9f9;
+        }
+
+        .mistake-box {
+            background: #ffebee;
+            border-left: 5px solid #f44336;
+            padding: 15px;
+            margin: 15px 0;
+            border-radius: 5px;
+        }
+
+        .mistake-box .wrong {
+            color: #c62828;
+            font-weight: bold;
+            margin-bottom: 8px;
+        }
+
+        .mistake-box .correct {
+            color: #2e7d32;
+            font-weight: bold;
+        }
+
+        .principle-box {
+            background: #f0f4ff;
+            border-left: 5px solid #667eea;
+            padding: 20px;
+            margin: 20px 0;
+            border-radius: 5px;
+        }
+
+        .principle-box h3 {
+            color: #667eea;
+            margin-bottom: 10px;
+        }
+
+        .principle-box p {
+            line-height: 1.6;
+        }
+
+        footer {
+            background: #f5f5f5;
+            padding: 20px;
+            text-align: center;
+            color: #666;
+            border-top: 1px solid #ddd;
+        }
+
+        @media (max-width: 768px) {
+            .content {
+                padding: 20px;
+            }
+
+            header h1 {
+                font-size: 1.8em;
+            }
+
+            table th, table td {
+                padding: 8px;
+                font-size: 0.9em;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Worksheet 7: Elements and Applications</h1>
+            <p>Connecting Element Properties to Real-World Uses</p>
+        </header>
+
+        <div class="content">
+            <!-- Principle Section -->
+            <div class="section">
+                <h2>Why Properties Matter for Applications</h2>
+                <div class="principle-box">
+                    <h3>KEY PRINCIPLE:</h3>
+                    <p>An element's <strong>properties</strong> determine what it can be <strong>used for</strong>.</p>
+                    <p style="margin-top: 10px;"><strong>Examples:</strong></p>
+                    <ul style="margin-left: 20px; margin-top: 10px;">
+                        <li><strong>Copper:</strong> Good electrical conductor + ductile → Used in electrical wires</li>
+                        <li><strong>Aluminum:</strong> Lightweight + strong → Used in aircraft</li>
+                        <li><strong>Mercury:</strong> Liquid at room temperature + expands reliably → Used in thermometers</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Common Elements -->
+            <div class="section">
+                <h2>Common Elements and Their Applications</h2>
+
+                <div class="element-card">
+                    <h3>🟠 COPPER (Cu)</h3>
+                    <p><strong>Key Properties:</strong> Good electrical/heat conductor; ductile</p>
+                    <p><strong>Uses:</strong> Electrical wiring, pipes, thermal conductors</p>
+                    <p><strong>Why:</strong> Conducts electricity and heat well; can be drawn into wires</p>
+                </div>
+
+                <div class="element-card">
+                    <h3>⚪ ALUMINUM (Al)</h3>
+                    <p><strong>Key Properties:</strong> Lightweight; strong; corrosion-resistant</p>
+                    <p><strong>Uses:</strong> Aircraft, foil, cans</p>
+                    <p><strong>Why:</strong> Strength-to-weight ratio is ideal; doesn't rust easily</p>
+                </div>
+
+                <div class="element-card">
+                    <h3>⚫ IRON (Fe)</h3>
+                    <p><strong>Key Properties:</strong> Strong; ferromagnetic; dense</p>
+                    <p><strong>Uses:</strong> Bridges, nails, construction, tools</p>
+                    <p><strong>Why:</strong> High strength for structural support</p>
+                </div>
+
+                <div class="element-card">
+                    <h3>🔵 ZINC (Zn)</h3>
+                    <p><strong>Key Properties:</strong> Corrosion-resistant; can coat other metals</p>
+                    <p><strong>Uses:</strong> Galvanizing steel, brass alloys</p>
+                    <p><strong>Why:</strong> Prevents rust when coating steel</p>
+                </div>
+
+                <div class="element-card">
+                    <h3>💧 MERCURY (Hg)</h3>
+                    <p><strong>Key Properties:</strong> Liquid metal; dense; expands reliably with heat</p>
+                    <p><strong>Uses:</strong> Thermometers, barometers (older ones)</p>
+                    <p><strong>Why:</strong> Only liquid metal; expands predictably when heated</p>
+                </div>
+
+                <div class="element-card">
+                    <h3>✨ GOLD (Au)</h3>
+                    <p><strong>Key Properties:</strong> Does not corrode; excellent conductor; ductile</p>
+                    <p><strong>Uses:</strong> Jewelry, circuit boards, dental work</p>
+                    <p><strong>Why:</strong> Never tarnishes; conducts electricity; beautiful appearance</p>
+                </div>
+
+                <div class="element-card">
+                    <h3>💎 SILVER (Ag)</h3>
+                    <p><strong>Key Properties:</strong> Best electrical conductor; shiny; ductile</p>
+                    <p><strong>Uses:</strong> Jewelry, circuit boards, mirrors</p>
+                    <p><strong>Why:</strong> Best conductor; visually appealing</p>
+                </div>
+            </div>
+
+            <!-- Practice Exercise 1 -->
+            <div class="section">
+                <h2>Practice Exercise 1: Property ↔ Application Matching</h2>
+
+                <div class="exercise">
+                    <div class="question">
+                        <div class="question-number">1. "This metal doesn't rust even in salty environments"</div>
+                        <div style="margin-bottom: 10px; color: #666;">Element: _________ | Application: _________</div>
+                        <div class="answer-reveal">
+                            <button class="answer-btn" onclick="toggleAnswer(this)">Show Answer</button>
+                            <div class="answer-box">
+                                <strong>Zinc</strong> (or Copper/Aluminum)<br>
+                                Used to coat steel to prevent rusting (galvanizing)
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="question">
+                        <div class="question-number">2. "This metal is the best conductor of electricity"</div>
+                        <div style="margin-bottom: 10px; color: #666;">Element: _________ | Application: _________</div>
+                        <div class="answer-reveal">
+                            <button class="answer-btn" onclick="toggleAnswer(this)">Show Answer</button>
+                            <div class="answer-box">
+                                <strong>Silver</strong><br>
+                                Used in circuit boards and high-end electrical components
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="question">
+                        <div class="question-number">3. "This liquid metal expands when heated"</div>
+                        <div style="margin-bottom: 10px; color: #666;">Element: _________ | Application: _________</div>
+                        <div class="answer-reveal">
+                            <button class="answer-btn" onclick="toggleAnswer(this)">Show Answer</button>
+                            <div class="answer-box">
+                                <strong>Mercury</strong><br>
+                                Used in thermometers to measure temperature
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="question">
+                        <div class="question-number">4. "This metal is so light that planes are made from it"</div>
+                        <div style="margin-bottom: 10px; color: #666;">Element: _________ | Application: _________</div>
+                        <div class="answer-reveal">
+                            <button class="answer-btn" onclick="toggleAnswer(this)">Show Answer</button>
+                            <div class="answer-box">
+                                <strong>Aluminum</strong><br>
+                                Lightweight yet strong, ideal for aircraft
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="question">
+                        <div class="question-number">5. "This metal is very strong and used in construction"</div>
+                        <div style="margin-bottom: 10px; color: #666;">Element: _________ | Application: _________</div>
+                        <div class="answer-reveal">
+                            <button class="answer-btn" onclick="toggleAnswer(this)">Show Answer</button>
+                            <div class="answer-box">
+                                <strong>Iron</strong><br>
+                                Used in bridges, buildings, and structural supports
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Practice Exercise 2 -->
+            <div class="section">
+                <h2>Practice Exercise 2: Why Is This Element Used?</h2>
+
+                <div class="exercise">
+                    <div class="question">
+                        <div class="question-number">A. Copper is used for electrical wiring</div>
+                        <div style="margin-bottom: 10px; color: #666;">Property: _________ (what property makes it suitable?)</div>
+                        <div class="answer-reveal">
+                            <button class="answer-btn" onclick="toggleAnswer(this)">Show Answer</button>
+                            <div class="answer-box">
+                                <strong>Good electrical conductor</strong> (and ductile so it can be drawn into wires)
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="question">
+                        <div class="question-number">B. Aluminum is used for aircraft</div>
+                        <div style="margin-bottom: 10px; color: #666;">Properties: _________ and _________</div>
+                        <div class="answer-reveal">
+                            <button class="answer-btn" onclick="toggleAnswer(this)">Show Answer</button>
+                            <div class="answer-box">
+                                <strong>Lightweight AND strong</strong> (provides the best strength-to-weight ratio)
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="question">
+                        <div class="question-number">C. Gold is used for jewelry</div>
+                        <div style="margin-bottom: 10px; color: #666;">Properties: _________ and _________</div>
+                        <div class="answer-reveal">
+                            <button class="answer-btn" onclick="toggleAnswer(this)">Show Answer</button>
+                            <div class="answer-box">
+                                <strong>Does not corrode AND is shiny</strong> (stays beautiful and doesn't tarnish)
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="question">
+                        <div class="question-number">D. Mercury is used in thermometers</div>
+                        <div style="margin-bottom: 10px; color: #666;">Properties: _________, _________, and _________</div>
+                        <div class="answer-reveal">
+                            <button class="answer-btn" onclick="toggleAnswer(this)">Show Answer</button>
+                            <div class="answer-box">
+                                <strong>Liquid at room temperature AND expands with heat AND is dense</strong>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Exam Questions -->
+            <div class="section">
+                <h2>Common Exam Questions</h2>
+
+                <div class="exercise">
+                    <div class="question">
+                        <div class="question-number">Q1: Why is copper used for electrical wiring instead of aluminum?</div>
+                        <div style="margin-bottom: 10px;">
+                            <div style="margin: 8px 0;"><strong>A)</strong> Copper is cheaper</div>
+                            <div style="margin: 8px 0;"><strong>B)</strong> Copper is a better electrical conductor</div>
+                            <div style="margin: 8px 0;"><strong>C)</strong> Copper is stronger</div>
+                            <div style="margin: 8px 0;"><strong>D)</strong> Copper is lighter</div>
+                        </div>
+                        <div class="answer-reveal">
+                            <button class="answer-btn" onclick="toggleAnswer(this)">Show Answer</button>
+                            <div class="answer-box">
+                                <strong>Answer: B ✓</strong><br>
+                                Copper conducts electricity better, making it ideal for wiring.
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="question">
+                        <div class="question-number">Q2: Why is aluminum used for aircraft instead of steel?</div>
+                        <div style="margin-bottom: 10px;">
+                            <div style="margin: 8px 0;"><strong>A)</strong> Aluminum is stronger</div>
+                            <div style="margin: 8px 0;"><strong>B)</strong> Aluminum is more abundant</div>
+                            <div style="margin: 8px 0;"><strong>C)</strong> Aluminum is lighter and still strong</div>
+                            <div style="margin: 8px 0;"><strong>D)</strong> Aluminum is cheaper</div>
+                        </div>
+                        <div class="answer-reveal">
+                            <button class="answer-btn" onclick="toggleAnswer(this)">Show Answer</button>
+                            <div class="answer-box">
+                                <strong>Answer: C ✓</strong><br>
+                                Strength-to-weight ratio is crucial for aircraft.
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="question">
+                        <div class="question-number">Q3: Why can't you use iron for jewelry?</div>
+                        <div style="margin-bottom: 10px;">
+                            <div style="margin: 8px 0;"><strong>A)</strong> Iron is magnetic</div>
+                            <div style="margin: 8px 0;"><strong>B)</strong> Iron corrodes and rusts easily</div>
+                            <div style="margin: 8px 0;"><strong>C)</strong> Iron is too expensive</div>
+                            <div style="margin: 8px 0;"><strong>D)</strong> Iron is too heavy</div>
+                        </div>
+                        <div class="answer-reveal">
+                            <button class="answer-btn" onclick="toggleAnswer(this)">Show Answer</button>
+                            <div class="answer-box">
+                                <strong>Answer: B ✓</strong><br>
+                                Iron oxidizes (rusts) in air and moisture, making it unsuitable for jewelry.
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="question">
+                        <div class="question-number">Q4: A student wants to coat steel to prevent rusting. Which metal should they use?</div>
+                        <div style="margin-bottom: 10px;">
+                            <div style="margin: 8px 0;"><strong>A)</strong> Copper</div>
+                            <div style="margin: 8px 0;"><strong>B)</strong> Mercury</div>
+                            <div style="margin: 8px 0;"><strong>C)</strong> Zinc</div>
+                            <div style="margin: 8px 0;"><strong>D)</strong> Iron</div>
+                        </div>
+                        <div class="answer-reveal">
+                            <button class="answer-btn" onclick="toggleAnswer(this)">Show Answer</button>
+                            <div class="answer-box">
+                                <strong>Answer: C ✓</strong><br>
+                                Zinc is corrosion-resistant and commonly used for galvanizing steel.
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Common Mistakes -->
+            <div class="section">
+                <h2>Common Mistakes to Avoid</h2>
+
+                <div class="mistake-box">
+                    <div class="wrong">❌ "Copper is used for aircraft because it's strong"</div>
+                    <div class="correct">✅ CORRECT: Aluminum is used (it's light yet strong). Copper is too heavy and dense.</div>
+                </div>
+
+                <div class="mistake-box">
+                    <div class="wrong">❌ "Gold is not used much because it's rare"</div>
+                    <div class="correct">✅ CORRECT: Gold IS used (jewelry, circuits) despite being rare. Its non-corrosive property makes it valuable.</div>
+                </div>
+
+                <div class="mistake-box">
+                    <div class="wrong">❌ "Mercury is used because it's a metal"</div>
+                    <div class="correct">✅ CORRECT: Mercury is used because it's the ONLY liquid metal AND expands reliably with temperature.</div>
+                </div>
+
+                <div class="mistake-box">
+                    <div class="wrong">❌ "Iron is used for jewelry because it's strong"</div>
+                    <div class="correct">✅ CORRECT: Iron RUSTS and tarnishes, making it unsuitable for jewelry. Gold or silver is better.</div>
+                </div>
+
+                <div class="mistake-box">
+                    <div class="wrong">❌ "All metals are equally good conductors"</div>
+                    <div class="correct">✅ CORRECT: Electrical conductivity varies. Silver and copper are excellent; aluminum is good; iron is poor.</div>
+                </div>
+            </div>
+
+            <!-- Summary Table -->
+            <div class="section">
+                <h2>Quick Reference: Element Properties and Uses</h2>
+                <table>
+                    <tr>
+                        <th>Element</th>
+                        <th>Key Property</th>
+                        <th>Main Application</th>
+                        <th>Why</th>
+                    </tr>
+                    <tr>
+                        <td><strong>Copper</strong></td>
+                        <td>Good conductor</td>
+                        <td>Electrical wiring</td>
+                        <td>Conducts electricity well</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Aluminum</strong></td>
+                        <td>Lightweight + strong</td>
+                        <td>Aircraft</td>
+                        <td>Best strength-to-weight ratio</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Iron</strong></td>
+                        <td>High strength</td>
+                        <td>Construction</td>
+                        <td>Structural support</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Zinc</strong></td>
+                        <td>Corrosion-resistant</td>
+                        <td>Galvanizing steel</td>
+                        <td>Prevents rusting</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Mercury</strong></td>
+                        <td>Liquid + expands</td>
+                        <td>Thermometers</td>
+                        <td>Reliable temperature indicator</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Gold</strong></td>
+                        <td>Doesn't corrode</td>
+                        <td>Jewelry</td>
+                        <td>Stays beautiful forever</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Silver</strong></td>
+                        <td>Best conductor</td>
+                        <td>Circuit boards</td>
+                        <td>Superior electrical conductivity</td>
+                    </tr>
+                </table>
+            </div>
+        </div>
+
+        <footer>
+            <p>Science Tutoring - Units 9-14 Worksheets</p>
+            <p>Click "Show Answer" buttons to check your work</p>
+        </footer>
+    </div>
+
+    <script>
+        function toggleAnswer(button) {
+            const answerBox = button.nextElementSibling;
+            answerBox.classList.toggle('show');
+            button.textContent = answerBox.classList.contains('show') ? 'Hide Answer' : 'Show Answer';
+        }
+    </script>
+</body>
+</html>

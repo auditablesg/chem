@@ -1,0 +1,479 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Worksheet 4: Physical vs. Chemical Changes</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #fa709a 0%, #fee140 100%);
+            min-height: 100vh;
+            padding: 20px;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            background: white;
+            border-radius: 10px;
+            box-shadow: 0 10px 40px rgba(0,0,0,0.3);
+            overflow: hidden;
+        }
+
+        header {
+            background: linear-gradient(135deg, #fa709a 0%, #fee140 100%);
+            color: white;
+            padding: 30px;
+            text-align: center;
+        }
+
+        header h1 {
+            font-size: 2.5em;
+            margin-bottom: 10px;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+        }
+
+        .content {
+            padding: 40px;
+        }
+
+        .section {
+            margin-bottom: 40px;
+        }
+
+        .section h2 {
+            color: #d84315;
+            border-bottom: 3px solid #d84315;
+            padding-bottom: 10px;
+            margin-bottom: 20px;
+            font-size: 1.8em;
+        }
+
+        .definition-box {
+            background: #fff3e0;
+            border-left: 5px solid #ff6f00;
+            padding: 20px;
+            margin-bottom: 20px;
+            border-radius: 5px;
+        }
+
+        .definition-box h3 {
+            color: #d84315;
+            margin-bottom: 10px;
+            font-size: 1.3em;
+        }
+
+        .definition-box ul {
+            margin-left: 20px;
+            line-height: 1.8;
+        }
+
+        .exercise {
+            background: #fff9e6;
+            border: 2px solid #ffc107;
+            padding: 20px;
+            margin-bottom: 20px;
+            border-radius: 5px;
+        }
+
+        .exercise h3 {
+            color: #ff9800;
+            margin-bottom: 15px;
+        }
+
+        .question {
+            margin-bottom: 20px;
+            padding: 15px;
+            background: white;
+            border-radius: 5px;
+            border-left: 4px solid #ff9800;
+        }
+
+        .question-number {
+            font-weight: bold;
+            color: #d84315;
+            margin-bottom: 8px;
+        }
+
+        .question-text {
+            margin-bottom: 12px;
+            line-height: 1.6;
+        }
+
+        .answer-btn {
+            background: #d84315;
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 1em;
+            transition: background 0.3s;
+        }
+
+        .answer-btn:hover {
+            background: #bf360c;
+        }
+
+        .answer-box {
+            margin-top: 10px;
+            padding: 15px;
+            background: #e8f5e9;
+            border-left: 4px solid #4caf50;
+            border-radius: 5px;
+            display: none;
+            line-height: 1.6;
+        }
+
+        .answer-box.show {
+            display: block;
+        }
+
+        .clue-box {
+            background: #f3e5f5;
+            border-left: 5px solid #9c27b0;
+            padding: 20px;
+            margin: 20px 0;
+            border-radius: 5px;
+        }
+
+        .clue-box h3 {
+            color: #6a1b9a;
+            margin-bottom: 10px;
+        }
+
+        .clue-box ul {
+            margin-left: 20px;
+            line-height: 1.8;
+        }
+
+        .mistake-box {
+            background: #ffebee;
+            border-left: 5px solid #f44336;
+            padding: 15px;
+            margin: 15px 0;
+            border-radius: 5px;
+        }
+
+        .mistake-box .wrong {
+            color: #c62828;
+            font-weight: bold;
+            margin-bottom: 8px;
+        }
+
+        .mistake-box .correct {
+            color: #2e7d32;
+            font-weight: bold;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 20px 0;
+        }
+
+        table th, table td {
+            border: 1px solid #ddd;
+            padding: 12px;
+            text-align: left;
+        }
+
+        table th {
+            background: #d84315;
+            color: white;
+        }
+
+        table tr:nth-child(even) {
+            background: #f9f9f9;
+        }
+
+        footer {
+            background: #f5f5f5;
+            padding: 20px;
+            text-align: center;
+            color: #666;
+            border-top: 1px solid #ddd;
+        }
+
+        @media (max-width: 768px) {
+            .content {
+                padding: 20px;
+            }
+
+            header h1 {
+                font-size: 1.8em;
+            }
+
+            table th, table td {
+                padding: 8px;
+                font-size: 0.9em;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Worksheet 4: Physical vs. Chemical Changes</h1>
+            <p>Identifying What Changed and How</p>
+        </header>
+
+        <div class="content">
+            <!-- Key Definitions -->
+            <div class="section">
+                <h2>Key Definitions</h2>
+
+                <div class="definition-box">
+                    <h3>PHYSICAL CHANGE</h3>
+                    <ul>
+                        <li>The <strong>substance stays the same</strong> (no new substance forms)</li>
+                        <li><strong>Properties change</strong> (appearance, state, size, shape)</li>
+                        <li><strong>Reversible</strong> (usually can be undone)</li>
+                        <li><strong>No new atoms/molecules</strong> are created</li>
+                        <li><strong>Examples:</strong> melting, freezing, dissolving, cutting, grinding</li>
+                    </ul>
+                </div>
+
+                <div class="definition-box">
+                    <h3>CHEMICAL CHANGE</h3>
+                    <ul>
+                        <li><strong>A new substance forms</strong> (atoms rearrange into new molecules)</li>
+                        <li><strong>Properties change dramatically</strong> (new color, new substance)</li>
+                        <li><strong>Usually irreversible</strong> (hard or impossible to undo)</li>
+                        <li><strong>New atoms/molecules</strong> are created</li>
+                        <li><strong>Examples:</strong> burning, rusting, cooking, digesting, photosynthesis</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Clue Words -->
+            <div class="section">
+                <h2>Clue Words for Chemical Changes</h2>
+                <div class="clue-box">
+                    <h3>Chemical changes often have these clue words:</h3>
+                    <ul>
+                        <li><strong>Burns</strong> ← combustion reaction</li>
+                        <li><strong>Rusts</strong> ← oxidation reaction</li>
+                        <li><strong>Rots</strong> ← decomposition</li>
+                        <li><strong>Reacts</strong> ← explicitly says a reaction happened</li>
+                        <li><strong>Ferments</strong> ← bacteria/yeast breaking down substance</li>
+                        <li><strong>Digests</strong> ← enzymes breaking down food</li>
+                        <li><strong>Explodes</strong> ← rapid chemical reaction</li>
+                        <li><strong>Cooks</strong> ← heat changing food's chemical structure</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Practice Exercise 1 -->
+            <div class="section">
+                <h2>Practice Exercise 1: Identify the Type</h2>
+                <p style="margin-bottom: 20px; color: #666;">Decide if each is a PHYSICAL (P) or CHEMICAL (C) change:</p>
+
+                <div class="exercise">
+                    <div class="question">
+                        <div class="question-number">1. Ice melting into water</div>
+                        <div class="answer-reveal">
+                            <button class="answer-btn" onclick="toggleAnswer(this)">Show Answer</button>
+                            <div class="answer-box">
+                                <strong>P (Physical) ✓</strong><br>
+                                Water molecules stay the same. Only the state changes (solid → liquid). It can be refrozen.
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="question">
+                        <div class="question-number">2. Iron rusting</div>
+                        <div class="answer-reveal">
+                            <button class="answer-btn" onclick="toggleAnswer(this)">Show Answer</button>
+                            <div class="answer-box">
+                                <strong>C (Chemical) ✓</strong><br>
+                                Iron reacts with oxygen to form iron oxide (rust), a NEW substance. It can't simply be undone.
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="question">
+                        <div class="question-number">3. Sugar dissolving in water</div>
+                        <div class="answer-reveal">
+                            <button class="answer-btn" onclick="toggleAnswer(this)">Show Answer</button>
+                            <div class="answer-box">
+                                <strong>P (Physical) ✓</strong><br>
+                                Sugar molecules stay the same—they're just mixed with water. You can evaporate the water to get the sugar back.
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="question">
+                        <div class="question-number">4. Paper burning</div>
+                        <div class="answer-reveal">
+                            <button class="answer-btn" onclick="toggleAnswer(this)">Show Answer</button>
+                            <div class="answer-box">
+                                <strong>C (Chemical) ✓</strong><br>
+                                Paper reacts with oxygen to form new substances (ash, gases). You can't reverse it—the new substances are very different.
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="question">
+                        <div class="question-number">5. Chopping wood</div>
+                        <div class="answer-reveal">
+                            <button class="answer-btn" onclick="toggleAnswer(this)">Show Answer</button>
+                            <div class="answer-box">
+                                <strong>P (Physical) ✓</strong><br>
+                                The wood is still wood, just in smaller pieces. The wood's chemical makeup hasn't changed.
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="question">
+                        <div class="question-number">6. Milk souring</div>
+                        <div class="answer-reveal">
+                            <button class="answer-btn" onclick="toggleAnswer(this)">Show Answer</button>
+                            <div class="answer-box">
+                                <strong>C (Chemical) ✓</strong><br>
+                                Bacteria break down lactose into new substances (lactic acid). The milk is now a different substance.
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="question">
+                        <div class="question-number">7. Stretching a rubber band</div>
+                        <div class="answer-reveal">
+                            <button class="answer-btn" onclick="toggleAnswer(this)">Show Answer</button>
+                            <div class="answer-box">
+                                <strong>P (Physical) ✓</strong><br>
+                                The rubber is still rubber. Its shape changed, but its properties and chemical makeup stayed the same.
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="question">
+                        <div class="question-number">8. Candle wax melting</div>
+                        <div class="answer-reveal">
+                            <button class="answer-btn" onclick="toggleAnswer(this)">Show Answer</button>
+                            <div class="answer-box">
+                                <strong>P (Physical) ✓</strong><br>
+                                Wax is still wax, just melted. It can resolidify into the same substance.
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="question">
+                        <div class="question-number">9. A candle burning</div>
+                        <div class="answer-reveal">
+                            <button class="answer-btn" onclick="toggleAnswer(this)">Show Answer</button>
+                            <div class="answer-box">
+                                <strong>C (Chemical) ✓</strong><br>
+                                Wax reacts with oxygen to form new substances (carbon dioxide, water vapor, ash). The original wax is gone.
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="question">
+                        <div class="question-number">10. Alcohol evaporating</div>
+                        <div class="answer-reveal">
+                            <button class="answer-btn" onclick="toggleAnswer(this)">Show Answer</button>
+                            <div class="answer-box">
+                                <strong>P (Physical) ✓</strong><br>
+                                Alcohol molecules escape as vapor. The alcohol is still alcohol—just in a different state. It can be condensed back to liquid.
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Common Mistakes -->
+            <div class="section">
+                <h2>Common Mistakes to Avoid</h2>
+
+                <div class="mistake-box">
+                    <div class="wrong">❌ "If a substance changes state, it's a chemical change"</div>
+                    <div class="correct">✅ CORRECT: Melting, freezing, evaporation are PHYSICAL changes. The substance stays the same.</div>
+                </div>
+
+                <div class="mistake-box">
+                    <div class="wrong">❌ "If I can't see the original substance anymore, it must be chemical"</div>
+                    <div class="correct">✅ CORRECT: Dissolving sugar in water makes it invisible but it's still a PHYSICAL change—you can get it back by evaporating.</div>
+                </div>
+
+                <div class="mistake-box">
+                    <div class="wrong">❌ "If heat is used, it must be chemical"</div>
+                    <div class="correct">✅ CORRECT: Melting, evaporation, and boiling use heat but are PHYSICAL changes.</div>
+                </div>
+
+                <div class="mistake-box">
+                    <div class="wrong">❌ "Boiling is always a chemical change"</div>
+                    <div class="correct">✅ CORRECT: Boiling water is PHYSICAL (state change). But boiling an egg is CHEMICAL (proteins restructure).</div>
+                </div>
+            </div>
+
+            <!-- Evidence of Chemical Change -->
+            <div class="section">
+                <h2>Evidence of Chemical Change</h2>
+                <div class="clue-box">
+                    <h3>When a chemical change happens, look for:</h3>
+                    <ul>
+                        <li>✓ <strong>New color</strong> (rust is orange/brown; fresh iron is gray)</li>
+                        <li>✓ <strong>Heat or light released</strong> (fire, explosion, glow)</li>
+                        <li>✓ <strong>Gas produced</strong> (bubbles, fumes, smell)</li>
+                        <li>✓ <strong>Precipitate forms</strong> (solid forms in liquid)</li>
+                        <li>✓ <strong>Can't reverse easily</strong> (ashes from paper can't become paper)</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Summary Table -->
+            <div class="section">
+                <h2>Quick Reference</h2>
+                <table>
+                    <tr>
+                        <th>Feature</th>
+                        <th>Physical Change</th>
+                        <th>Chemical Change</th>
+                    </tr>
+                    <tr>
+                        <td><strong>New Substance?</strong></td>
+                        <td>No</td>
+                        <td>Yes</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Reversible?</strong></td>
+                        <td>Usually</td>
+                        <td>Usually not</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Examples</strong></td>
+                        <td>Melting, dissolving, breaking</td>
+                        <td>Burning, rusting, cooking</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Clue Words</strong></td>
+                        <td>Melts, freezes, dissolves</td>
+                        <td>Burns, rusts, reacts</td>
+                    </tr>
+                </table>
+            </div>
+        </div>
+
+        <footer>
+            <p>Science Tutoring - Units 9-14 Worksheets</p>
+            <p>Click "Show Answer" buttons to check your work</p>
+        </footer>
+    </div>
+
+    <script>
+        function toggleAnswer(button) {
+            const answerBox = button.nextElementSibling;
+            answerBox.classList.toggle('show');
+            button.textContent = answerBox.classList.contains('show') ? 'Hide Answer' : 'Show Answer';
+        }
+    </script>
+</body>
+</html>

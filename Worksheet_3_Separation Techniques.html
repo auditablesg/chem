@@ -1,0 +1,447 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Worksheet 3: Separation Techniques</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);
+            min-height: 100vh;
+            padding: 20px;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            background: white;
+            border-radius: 10px;
+            box-shadow: 0 10px 40px rgba(0,0,0,0.3);
+            overflow: hidden;
+        }
+
+        header {
+            background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);
+            color: white;
+            padding: 30px;
+            text-align: center;
+        }
+
+        header h1 {
+            font-size: 2.5em;
+            margin-bottom: 10px;
+        }
+
+        .content {
+            padding: 40px;
+        }
+
+        .section {
+            margin-bottom: 40px;
+        }
+
+        .section h2 {
+            color: #0084ff;
+            border-bottom: 3px solid #0084ff;
+            padding-bottom: 10px;
+            margin-bottom: 20px;
+            font-size: 1.8em;
+        }
+
+        .technique-card {
+            background: #e1f5fe;
+            border: 2px solid #0084ff;
+            padding: 20px;
+            margin-bottom: 15px;
+            border-radius: 5px;
+        }
+
+        .technique-card h3 {
+            color: #01579b;
+            margin-bottom: 10px;
+            font-size: 1.3em;
+        }
+
+        .technique-card p {
+            margin: 8px 0;
+            line-height: 1.6;
+        }
+
+        .exercise {
+            background: #fff9e6;
+            border: 2px solid #ffc107;
+            padding: 20px;
+            margin-bottom: 20px;
+            border-radius: 5px;
+        }
+
+        .exercise h3 {
+            color: #ff9800;
+            margin-bottom: 15px;
+        }
+
+        .question {
+            margin-bottom: 20px;
+            padding: 15px;
+            background: white;
+            border-radius: 5px;
+            border-left: 4px solid #ff9800;
+        }
+
+        .question-number {
+            font-weight: bold;
+            color: #0084ff;
+            margin-bottom: 8px;
+        }
+
+        .question-text {
+            margin-bottom: 12px;
+            line-height: 1.6;
+        }
+
+        .answer-btn {
+            background: #0084ff;
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 1em;
+            transition: background 0.3s;
+        }
+
+        .answer-btn:hover {
+            background: #0051ba;
+        }
+
+        .answer-box {
+            margin-top: 10px;
+            padding: 15px;
+            background: #e8f5e9;
+            border-left: 4px solid #4caf50;
+            border-radius: 5px;
+            display: none;
+            line-height: 1.6;
+        }
+
+        .answer-box.show {
+            display: block;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 20px 0;
+        }
+
+        table th, table td {
+            border: 1px solid #ddd;
+            padding: 12px;
+            text-align: left;
+        }
+
+        table th {
+            background: #0084ff;
+            color: white;
+        }
+
+        table tr:nth-child(even) {
+            background: #f9f9f9;
+        }
+
+        .mistake-box {
+            background: #ffebee;
+            border-left: 5px solid #f44336;
+            padding: 15px;
+            margin: 15px 0;
+            border-radius: 5px;
+        }
+
+        .mistake-box .wrong {
+            color: #c62828;
+            font-weight: bold;
+            margin-bottom: 8px;
+        }
+
+        .mistake-box .correct {
+            color: #2e7d32;
+            font-weight: bold;
+        }
+
+        .decision-tree {
+            background: #f0f4ff;
+            border: 2px solid #0084ff;
+            padding: 20px;
+            border-radius: 5px;
+            font-family: 'Courier New', monospace;
+            line-height: 1.8;
+            margin: 20px 0;
+        }
+
+        footer {
+            background: #f5f5f5;
+            padding: 20px;
+            text-align: center;
+            color: #666;
+            border-top: 1px solid #ddd;
+        }
+
+        @media (max-width: 768px) {
+            .content {
+                padding: 20px;
+            }
+
+            header h1 {
+                font-size: 1.8em;
+            }
+
+            table th, table td {
+                padding: 8px;
+                font-size: 0.9em;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Worksheet 3: Separation Techniques</h1>
+            <p>Matching the Right Technique to the Right Mixture</p>
+        </header>
+
+        <div class="content">
+            <!-- Technique Overview -->
+            <div class="section">
+                <h2>Separation Techniques Overview</h2>
+
+                <div class="technique-card">
+                    <h3>🔽 FILTRATION</h3>
+                    <p><strong>What it separates:</strong> Solids from liquids</p>
+                    <p><strong>Key principle:</strong> Particle size difference</p>
+                    <p><strong>Example:</strong> Sand from water</p>
+                </div>
+
+                <div class="technique-card">
+                    <h3>☀️ EVAPORATION</h3>
+                    <p><strong>What it separates:</strong> Dissolved solids from liquid</p>
+                    <p><strong>Key principle:</strong> Heating to remove liquid</p>
+                    <p><strong>Example:</strong> Salt from saltwater</p>
+                </div>
+
+                <div class="technique-card">
+                    <h3>❄️ CRYSTALLISATION</h3>
+                    <p><strong>What it separates:</strong> Dissolved solids from solution</p>
+                    <p><strong>Key principle:</strong> Cooling to form crystals</p>
+                    <p><strong>Example:</strong> Sugar from sugar solution</p>
+                </div>
+
+                <div class="technique-card">
+                    <h3>🔥 DISTILLATION</h3>
+                    <p><strong>What it separates:</strong> Liquids with different boiling points</p>
+                    <p><strong>Key principle:</strong> Heating and condensing vapor</p>
+                    <p><strong>Example:</strong> Separating alcohol from water</p>
+                </div>
+
+                <div class="technique-card">
+                    <h3>📊 CHROMATOGRAPHY</h3>
+                    <p><strong>What it separates:</strong> Different colored dyes in solution</p>
+                    <p><strong>Key principle:</strong> Different movement through paper</p>
+                    <p><strong>Example:</strong> Separating ink pigments</p>
+                </div>
+
+                <div class="technique-card">
+                    <h3>🧲 MAGNETISM</h3>
+                    <p><strong>What it separates:</strong> Magnetic materials from non-magnetic</p>
+                    <p><strong>Key principle:</strong> Magnetic attraction</p>
+                    <p><strong>Example:</strong> Iron filings from sand</p>
+                </div>
+            </div>
+
+            <!-- Practice Exercise 1 -->
+            <div class="section">
+                <h2>Practice Exercise 1: Identify the Correct Technique</h2>
+
+                <div class="exercise">
+                    <div class="question">
+                        <div class="question-number">1. Saltwater (salt dissolved in water)</div>
+                        <div style="margin-bottom: 10px; color: #666;">Options: A) Filtration  B) Evaporation  C) Distillation  D) Crystallisation</div>
+                        <div class="answer-reveal">
+                            <button class="answer-btn" onclick="toggleAnswer(this)">Show Answer</button>
+                            <div class="answer-box">
+                                <strong>Answer: B (Evaporation) or D (Crystallisation) ✓</strong><br>
+                                Since salt is dissolved (not suspended), filtration won't work. Evaporation heats away the water, leaving salt crystals. Crystallisation cools the solution to form salt crystals.
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="question">
+                        <div class="question-number">2. Sand and gravel in water</div>
+                        <div style="margin-bottom: 10px; color: #666;">Options: A) Filtration  B) Evaporation  C) Magnetism  D) Chromatography</div>
+                        <div class="answer-reveal">
+                            <button class="answer-btn" onclick="toggleAnswer(this)">Show Answer</button>
+                            <div class="answer-box">
+                                <strong>Answer: A (Filtration) ✓</strong><br>
+                                Sand and gravel are suspended solids (not dissolved), so they can be separated by filtering through a fine mesh.
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="question">
+                        <div class="question-number">3. Iron filings mixed with sand</div>
+                        <div style="margin-bottom: 10px; color: #666;">Options: A) Filtration  B) Evaporation  C) Magnetism  D) Distillation</div>
+                        <div class="answer-reveal">
+                            <button class="answer-btn" onclick="toggleAnswer(this)">Show Answer</button>
+                            <div class="answer-box">
+                                <strong>Answer: C (Magnetism) ✓</strong><br>
+                                Iron is magnetic, sand is not. Use a magnet to separate them without needing liquid or heat.
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="question">
+                        <div class="question-number">4. Alcohol and water (both liquids)</div>
+                        <div style="margin-bottom: 10px; color: #666;">Options: A) Filtration  B) Evaporation  C) Distillation  D) Chromatography</div>
+                        <div class="answer-reveal">
+                            <button class="answer-btn" onclick="toggleAnswer(this)">Show Answer</button>
+                            <div class="answer-box">
+                                <strong>Answer: C (Distillation) ✓</strong><br>
+                                Both are liquids with different boiling points (water: 100°C, alcohol: 78°C). Distillation heats to separate them.
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="question">
+                        <div class="question-number">5. Ink colors on paper</div>
+                        <div style="margin-bottom: 10px; color: #666;">Options: A) Evaporation  B) Chromatography  C) Distillation  D) Magnetism</div>
+                        <div class="answer-reveal">
+                            <button class="answer-btn" onclick="toggleAnswer(this)">Show Answer</button>
+                            <div class="answer-box">
+                                <strong>Answer: B (Chromatography) ✓</strong><br>
+                                Different pigments move at different speeds through filter paper, separating by color.
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="question">
+                        <div class="question-number">6. Muddy water (mud suspended in water)</div>
+                        <div style="margin-bottom: 10px; color: #666;">Options: A) Magnetism  B) Distillation  C) Filtration  D) Evaporation</div>
+                        <div class="answer-reveal">
+                            <button class="answer-btn" onclick="toggleAnswer(this)">Show Answer</button>
+                            <div class="answer-box">
+                                <strong>Answer: C (Filtration) ✓</strong><br>
+                                Mud particles are suspended (not dissolved), so they can be filtered out.
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Decision Tree -->
+            <div class="section">
+                <h2>Decision Tree: Which Technique?</h2>
+                <div class="decision-tree">
+START: What type of mixture?
+
+├─ SOLID SUSPENDED IN LIQUID?
+│  └─ FILTRATION
+│
+├─ MAGNETIC SOLID IN NON-MAGNETIC?
+│  └─ MAGNETISM
+│
+├─ DISSOLVED SOLID IN LIQUID?
+│  ├─ Need the SOLID back? → EVAPORATION or CRYSTALLISATION
+│  └─ Need the LIQUID back? → DISTILLATION
+│
+├─ TWO LIQUIDS WITH DIFFERENT BOILING POINTS?
+│  └─ DISTILLATION
+│
+└─ DIFFERENT COLORED DYES IN SOLUTION?
+   └─ CHROMATOGRAPHY
+                </div>
+            </div>
+
+            <!-- Common Mistakes -->
+            <div class="section">
+                <h2>Common Mistakes to Avoid</h2>
+
+                <div class="mistake-box">
+                    <div class="wrong">❌ "Use filtration on dissolved salt in water"</div>
+                    <div class="correct">✅ CORRECT: Filtration only works for SUSPENDED solids. Dissolved substances need evaporation or crystallisation.</div>
+                </div>
+
+                <div class="mistake-box">
+                    <div class="wrong">❌ "Evaporation and distillation do the same thing"</div>
+                    <div class="correct">✅ CORRECT: Evaporation leaves the solid behind. Distillation collects the liquid vapors—different purposes.</div>
+                </div>
+
+                <div class="mistake-box">
+                    <div class="wrong">❌ "Chromatography is for separating solids from liquids"</div>
+                    <div class="correct">✅ CORRECT: Chromatography separates dissolved dyes or pigments by how they move through paper.</div>
+                </div>
+            </div>
+
+            <!-- Summary Table -->
+            <div class="section">
+                <h2>Quick Reference Table</h2>
+                <table>
+                    <tr>
+                        <th>Technique</th>
+                        <th>Use When</th>
+                        <th>Example</th>
+                    </tr>
+                    <tr>
+                        <td><strong>Filtration</strong></td>
+                        <td>Solids suspended in liquid</td>
+                        <td>Sand and water</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Evaporation</strong></td>
+                        <td>Need solid from solution</td>
+                        <td>Salt from saltwater</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Distillation</strong></td>
+                        <td>Need pure liquid from solution</td>
+                        <td>Water from saltwater</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Crystallisation</strong></td>
+                        <td>Pure crystals from solution</td>
+                        <td>Sugar crystals</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Chromatography</strong></td>
+                        <td>Separate dyes/pigments</td>
+                        <td>Ink colors</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Magnetism</strong></td>
+                        <td>Magnetic from non-magnetic</td>
+                        <td>Iron from sand</td>
+                    </tr>
+                </table>
+            </div>
+        </div>
+
+        <footer>
+            <p>Science Tutoring - Units 9-14 Worksheets</p>
+            <p>Click "Show Answer" buttons to check your work</p>
+        </footer>
+    </div>
+
+    <script>
+        function toggleAnswer(button) {
+            const answerBox = button.nextElementSibling;
+            answerBox.classList.toggle('show');
+            button.textContent = answerBox.classList.contains('show') ? 'Hide Answer' : 'Show Answer';
+        }
+    </script>
+</body>
+</html>

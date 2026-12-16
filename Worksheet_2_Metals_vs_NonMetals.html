@@ -1,0 +1,447 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Worksheet 2: Metals vs. Non-Metals</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
+            min-height: 100vh;
+            padding: 20px;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            background: white;
+            border-radius: 10px;
+            box-shadow: 0 10px 40px rgba(0,0,0,0.3);
+            overflow: hidden;
+        }
+
+        header {
+            background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
+            color: white;
+            padding: 30px;
+            text-align: center;
+        }
+
+        header h1 {
+            font-size: 2.5em;
+            margin-bottom: 10px;
+        }
+
+        .content {
+            padding: 40px;
+        }
+
+        .section {
+            margin-bottom: 40px;
+        }
+
+        .section h2 {
+            color: #f5576c;
+            border-bottom: 3px solid #f5576c;
+            padding-bottom: 10px;
+            margin-bottom: 20px;
+            font-size: 1.8em;
+        }
+
+        .properties-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 20px;
+            margin-bottom: 20px;
+        }
+
+        .property-box {
+            background: #fff3e0;
+            border-left: 5px solid #ff9800;
+            padding: 20px;
+            border-radius: 5px;
+        }
+
+        .property-box.non-metal {
+            background: #e3f2fd;
+            border-left-color: #2196f3;
+        }
+
+        .property-box h3 {
+            color: #ff9800;
+            margin-bottom: 15px;
+            font-size: 1.5em;
+        }
+
+        .property-box.non-metal h3 {
+            color: #2196f3;
+        }
+
+        .property-box ul {
+            margin-left: 20px;
+            line-height: 1.8;
+        }
+
+        .exercise {
+            background: #fff9e6;
+            border: 2px solid #ffc107;
+            padding: 20px;
+            margin-bottom: 20px;
+            border-radius: 5px;
+        }
+
+        .exercise h3 {
+            color: #ff9800;
+            margin-bottom: 15px;
+        }
+
+        .question {
+            margin-bottom: 20px;
+            padding: 15px;
+            background: white;
+            border-radius: 5px;
+            border-left: 4px solid #ff9800;
+        }
+
+        .question-number {
+            font-weight: bold;
+            color: #f5576c;
+            margin-bottom: 8px;
+        }
+
+        .question-text {
+            margin-bottom: 12px;
+            line-height: 1.6;
+        }
+
+        .answer-btn {
+            background: #f5576c;
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 1em;
+            transition: background 0.3s;
+        }
+
+        .answer-btn:hover {
+            background: #d63447;
+        }
+
+        .answer-box {
+            margin-top: 10px;
+            padding: 15px;
+            background: #e8f5e9;
+            border-left: 4px solid #4caf50;
+            border-radius: 5px;
+            display: none;
+            line-height: 1.6;
+        }
+
+        .answer-box.show {
+            display: block;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 20px 0;
+        }
+
+        table th, table td {
+            border: 1px solid #ddd;
+            padding: 12px;
+            text-align: left;
+        }
+
+        table th {
+            background: #f5576c;
+            color: white;
+        }
+
+        table tr:nth-child(even) {
+            background: #f9f9f9;
+        }
+
+        .mistake-box {
+            background: #ffebee;
+            border-left: 5px solid #f44336;
+            padding: 15px;
+            margin: 15px 0;
+            border-radius: 5px;
+        }
+
+        .mistake-box .wrong {
+            color: #c62828;
+            font-weight: bold;
+            margin-bottom: 8px;
+        }
+
+        .mistake-box .correct {
+            color: #2e7d32;
+            font-weight: bold;
+        }
+
+        footer {
+            background: #f5f5f5;
+            padding: 20px;
+            text-align: center;
+            color: #666;
+            border-top: 1px solid #ddd;
+        }
+
+        @media (max-width: 768px) {
+            .properties-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .content {
+                padding: 20px;
+            }
+
+            header h1 {
+                font-size: 1.8em;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Worksheet 2: Properties of Metals vs. Non-Metals</h1>
+            <p>Identifying What Changed and How</p>
+        </header>
+
+        <div class="content">
+            <!-- Properties Overview -->
+            <div class="section">
+                <h2>Properties Overview</h2>
+
+                <div class="properties-grid">
+                    <div class="property-box">
+                        <h3>🔧 METALS</h3>
+                        <ul>
+                            <li><strong>Appearance:</strong> Shiny, lustrous</li>
+                            <li><strong>Conductivity:</strong> Good heat and electrical conductors</li>
+                            <li><strong>Malleability:</strong> Can be hammered into shape</li>
+                            <li><strong>Ductility:</strong> Can be drawn into wires</li>
+                            <li><strong>Melting Point:</strong> Generally high</li>
+                            <li><strong>Hardness:</strong> Generally hard</li>
+                            <li><strong>Strength:</strong> Good strength</li>
+                        </ul>
+                    </div>
+
+                    <div class="property-box non-metal">
+                        <h3>⚗️ NON-METALS</h3>
+                        <ul>
+                            <li><strong>Appearance:</strong> Dull</li>
+                            <li><strong>Conductivity:</strong> Poor (except graphite)</li>
+                            <li><strong>Malleability:</strong> Brittle - cannot be hammered</li>
+                            <li><strong>Ductility:</strong> Brittle - cannot be drawn into wires</li>
+                            <li><strong>Melting Point:</strong> Generally low</li>
+                            <li><strong>Hardness:</strong> Varies (some hard, some soft)</li>
+                            <li><strong>Strength:</strong> Generally weak</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Practice Exercise 1 -->
+            <div class="section">
+                <h2>Practice Exercise 1: Property Identification</h2>
+                <p style="margin-bottom: 20px; color: #666;">Identify whether each describes a METAL (M) or NON-METAL (N):</p>
+
+                <div class="exercise">
+                    <div class="question">
+                        <div class="question-number">1. Can be beaten into thin sheets without breaking</div>
+                        <div class="answer-reveal">
+                            <button class="answer-btn" onclick="toggleAnswer(this)">Show Answer</button>
+                            <div class="answer-box">
+                                <strong>M (Metal)</strong> — This is malleability, a metal property
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="question">
+                        <div class="question-number">2. Breaks into pieces when struck with a hammer</div>
+                        <div class="answer-reveal">
+                            <button class="answer-btn" onclick="toggleAnswer(this)">Show Answer</button>
+                            <div class="answer-box">
+                                <strong>N (Non-Metal)</strong> — This is brittleness, a non-metal property
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="question">
+                        <div class="question-number">3. Conducts electricity when it's a solid</div>
+                        <div class="answer-reveal">
+                            <button class="answer-btn" onclick="toggleAnswer(this)">Show Answer</button>
+                            <div class="answer-box">
+                                <strong>M (Metal)</strong> — Metals conduct electricity in solid state
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="question">
+                        <div class="question-number">4. Can be drawn out into a thin wire</div>
+                        <div class="answer-reveal">
+                            <button class="answer-btn" onclick="toggleAnswer(this)">Show Answer</button>
+                            <div class="answer-box">
+                                <strong>M (Metal)</strong> — This is ductility, a metal property
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="question">
+                        <div class="question-number">5. Looks dull and breaks easily</div>
+                        <div class="answer-reveal">
+                            <button class="answer-btn" onclick="toggleAnswer(this)">Show Answer</button>
+                            <div class="answer-box">
+                                <strong>N (Non-Metal)</strong> — Both dull appearance and brittleness
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Application Questions -->
+            <div class="section">
+                <h2>Application Questions</h2>
+
+                <div class="exercise">
+                    <div class="question">
+                        <div class="question-number">Q1: Why is copper used for electrical wiring instead of carbon?</div>
+                        <div style="margin-bottom: 10px;">
+                            <div style="margin: 8px 0;"><strong>A)</strong> Carbon is too expensive</div>
+                            <div style="margin: 8px 0;"><strong>B)</strong> Copper is shiny</div>
+                            <div style="margin: 8px 0;"><strong>C)</strong> Copper is a metal and conducts electricity well, while carbon doesn't conduct well unless in special forms</div>
+                        </div>
+                        <div class="answer-reveal">
+                            <button class="answer-btn" onclick="toggleAnswer(this)">Show Answer</button>
+                            <div class="answer-box">
+                                <strong>Answer: C ✓</strong><br>
+                                Copper is a metal with excellent electrical conductivity in its standard form. Carbon only conducts in special graphite form.
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="question">
+                        <div class="question-number">Q2: Why can aluminum foil be made so thin without tearing?</div>
+                        <div style="margin-bottom: 10px;">
+                            <div style="margin: 8px 0;"><strong>A)</strong> Because aluminum is a non-metal</div>
+                            <div style="margin: 8px 0;"><strong>B)</strong> Because aluminum is malleable and ductile, allowing it to be beaten into thin sheets</div>
+                            <div style="margin: 8px 0;"><strong>C)</strong> Because aluminum is not shiny</div>
+                        </div>
+                        <div class="answer-reveal">
+                            <button class="answer-btn" onclick="toggleAnswer(this)">Show Answer</button>
+                            <div class="answer-box">
+                                <strong>Answer: B ✓</strong><br>
+                                Malleability and ductility allow atoms to slide without breaking the metallic bond.
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="question">
+                        <div class="question-number">Q3: Why would a hammer break a ceramic plate but only dent a metal plate?</div>
+                        <div style="margin-bottom: 10px;">
+                            <div style="margin: 8px 0;"><strong>A)</strong> Ceramics are brittle (non-metal properties), metals are malleable</div>
+                            <div style="margin: 8px 0;"><strong>B)</strong> Ceramics are more expensive</div>
+                            <div style="margin: 8px 0;"><strong>C)</strong> Metals are always harder</div>
+                        </div>
+                        <div class="answer-reveal">
+                            <button class="answer-btn" onclick="toggleAnswer(this)">Show Answer</button>
+                            <div class="answer-box">
+                                <strong>Answer: A ✓</strong><br>
+                                Ceramics shatter because of brittleness. Metals deform because of malleability.
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Common Mistakes -->
+            <div class="section">
+                <h2>Common Mistakes to Avoid</h2>
+
+                <div class="mistake-box">
+                    <div class="wrong">❌ "All metals are shiny and all non-metals are dull"</div>
+                    <div class="correct">✅ CORRECT: Most metals are shiny, but some non-metals can be shiny too (e.g., iodine crystals)</div>
+                </div>
+
+                <div class="mistake-box">
+                    <div class="wrong">❌ "If something conducts electricity, it must be a metal"</div>
+                    <div class="correct">✅ CORRECT: Graphite (a form of carbon, a non-metal) conducts electricity</div>
+                </div>
+
+                <div class="mistake-box">
+                    <div class="wrong">❌ "All non-metals are soft"</div>
+                    <div class="correct">✅ CORRECT: Diamond (a non-metal form of carbon) is extremely hard</div>
+                </div>
+
+                <div class="mistake-box">
+                    <div class="wrong">❌ "Temperature doesn't affect rate of dissolving"</div>
+                    <div class="correct">✅ CORRECT: Temperature greatly affects rate. Warm water dissolves solutes faster</div>
+                </div>
+            </div>
+
+            <!-- Summary Table -->
+            <div class="section">
+                <h2>Quick Reference Table</h2>
+                <table>
+                    <tr>
+                        <th>Property</th>
+                        <th>Metal</th>
+                        <th>Non-Metal</th>
+                    </tr>
+                    <tr>
+                        <td><strong>Appearance</strong></td>
+                        <td>Shiny</td>
+                        <td>Dull</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Conductor</strong></td>
+                        <td>Yes</td>
+                        <td>No (except graphite)</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Malleability</strong></td>
+                        <td>Malleable</td>
+                        <td>Brittle</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Ductility</strong></td>
+                        <td>Ductile</td>
+                        <td>Brittle</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Melting Point</strong></td>
+                        <td>High</td>
+                        <td>Low</td>
+                    </tr>
+                </table>
+            </div>
+        </div>
+
+        <footer>
+            <p>Science Tutoring - Units 9-14 Worksheets</p>
+            <p>Click "Show Answer" buttons to check your responses</p>
+        </footer>
+    </div>
+
+    <script>
+        function toggleAnswer(button) {
+            const answerBox = button.nextElementSibling;
+            answerBox.classList.toggle('show');
+            button.textContent = answerBox.classList.contains('show') ? 'Hide Answer' : 'Show Answer';
+        }
+    </script>
+</body>
+</html>

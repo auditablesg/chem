@@ -5,225 +5,36 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Worksheet 6: Key Word Precision</title>
     <style>
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-        }
-
-        body {
-            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
-            min-height: 100vh;
-            padding: 20px;
-        }
-
-        .container {
-            max-width: 900px;
-            margin: 0 auto;
-            background: white;
-            border-radius: 10px;
-            box-shadow: 0 10px 40px rgba(0,0,0,0.3);
-            overflow: hidden;
-        }
-
-        header {
-            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
-            color: white;
-            padding: 30px;
-            text-align: center;
-        }
-
-        header h1 {
-            font-size: 2.5em;
-            margin-bottom: 10px;
-        }
-
-        .content {
-            padding: 40px;
-        }
-
-        .section {
-            margin-bottom: 40px;
-        }
-
-        .section h2 {
-            color: #667eea;
-            border-bottom: 3px solid #667eea;
-            padding-bottom: 10px;
-            margin-bottom: 20px;
-            font-size: 1.8em;
-        }
-
-        .definition-pair {
-            background: #f0f4ff;
-            border-left: 5px solid #667eea;
-            padding: 20px;
-            margin-bottom: 20px;
-            border-radius: 5px;
-        }
-
-        .definition-pair h3 {
-            color: #667eea;
-            margin-bottom: 10px;
-            font-size: 1.3em;
-        }
-
-        .definition-pair p {
-            margin: 8px 0;
-            line-height: 1.6;
-        }
-
-        .definition-pair strong {
-            color: #333;
-        }
-
-        .definition-pair .example {
-            color: #555;
-            font-style: italic;
-            margin-top: 10px;
-        }
-
-        .exercise {
-            background: #fff9e6;
-            border: 2px solid #ffc107;
-            padding: 20px;
-            margin-bottom: 20px;
-            border-radius: 5px;
-        }
-
-        .exercise h3 {
-            color: #ff9800;
-            margin-bottom: 15px;
-        }
-
-        .question {
-            margin-bottom: 20px;
-            padding: 15px;
-            background: white;
-            border-radius: 5px;
-            border-left: 4px solid #ff9800;
-        }
-
-        .question-number {
-            font-weight: bold;
-            color: #667eea;
-            margin-bottom: 8px;
-        }
-
-        .question-text {
-            margin-bottom: 12px;
-            line-height: 1.6;
-        }
-
-        .answer-btn {
-            background: #667eea;
-            color: white;
-            border: none;
-            padding: 10px 20px;
-            border-radius: 5px;
-            cursor: pointer;
-            font-size: 1em;
-            transition: background 0.3s;
-        }
-
-        .answer-btn:hover {
-            background: #764ba2;
-        }
-
-        .answer-box {
-            margin-top: 10px;
-            padding: 15px;
-            background: #e8f5e9;
-            border-left: 4px solid #4caf50;
-            border-radius: 5px;
-            display: none;
-            line-height: 1.6;
-        }
-
-        .answer-box.show {
-            display: block;
-        }
-
-        .mistake-box {
-            background: #ffebee;
-            border-left: 5px solid #f44336;
-            padding: 15px;
-            margin: 15px 0;
-            border-radius: 5px;
-        }
-
-        .mistake-box .wrong {
-            color: #c62828;
-            font-weight: bold;
-            margin-bottom: 8px;
-        }
-
-        .mistake-box .correct {
-            color: #2e7d32;
-            font-weight: bold;
-        }
-
-        table {
-            width: 100%;
-            border-collapse: collapse;
-            margin: 20px 0;
-        }
-
-        table th, table td {
-            border: 1px solid #ddd;
-            padding: 12px;
-            text-align: left;
-        }
-
-        table th {
-            background: #667eea;
-            color: white;
-        }
-
-        table tr:nth-child(even) {
-            background: #f9f9f9;
-        }
-
-        .rewrite-example {
-            background: #fff3cd;
-            border-left: 5px solid #ff9800;
-            padding: 15px;
-            margin: 15px 0;
-            border-radius: 5px;
-        }
-
-        .rewrite-example .wrong-text {
-            color: #c62828;
-            margin-bottom: 10px;
-        }
-
-        .rewrite-example .correct-text {
-            color: #2e7d32;
-        }
-
-        footer {
-            background: #f5f5f5;
-            padding: 20px;
-            text-align: center;
-            color: #666;
-            border-top: 1px solid #ddd;
-        }
-
-        @media (max-width: 768px) {
-            .content {
-                padding: 20px;
-            }
-
-            header h1 {
-                font-size: 1.8em;
-            }
-
-            table th, table td {
-                padding: 8px;
-                font-size: 0.9em;
-            }
-        }
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); min-height: 100vh; padding: 20px; }
+        .container { max-width: 900px; margin: 0 auto; background: white; border-radius: 10px; box-shadow: 0 10px 40px rgba(0,0,0,0.3); overflow: hidden; }
+        header { background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); color: white; padding: 30px; text-align: center; }
+        header h1 { font-size: 2.5em; margin-bottom: 10px; }
+        .content { padding: 40px; }
+        .section { margin-bottom: 40px; }
+        .section h2 { color: #667eea; border-bottom: 3px solid #667eea; padding-bottom: 10px; margin-bottom: 20px; font-size: 1.8em; }
+        .definition-pair { background: #f0f4ff; border-left: 5px solid #667eea; padding: 20px; margin-bottom: 20px; border-radius: 5px; }
+        .definition-pair h3 { color: #667eea; margin-bottom: 10px; font-size: 1.3em; }
+        .definition-pair p { margin: 8px 0; line-height: 1.6; }
+        .definition-pair .example { color: #555; font-style: italic; margin-top: 10px; }
+        .exercise { background: #fff9e6; border: 2px solid #ffc107; padding: 20px; margin-bottom: 20px; border-radius: 5px; }
+        .question { margin-bottom: 25px; padding: 15px; background: white; border-radius: 5px; border-left: 4px solid #ff9800; }
+        .question-number { font-weight: bold; color: #667eea; margin-bottom: 8px; }
+        .answer-input { width: 100%; padding: 10px; border: 2px solid #667eea; border-radius: 5px; font-size: 1em; margin: 10px 0; }
+        .answer-input:focus { outline: none; border-color: #764ba2; box-shadow: 0 0 5px rgba(102, 126, 234, 0.5); }
+        .button-group { display: flex; gap: 10px; margin-top: 10px; flex-wrap: wrap; }
+        .answer-btn { background: #667eea; color: white; border: none; padding: 10px 20px; border-radius: 5px; cursor: pointer; font-size: 1em; transition: background 0.3s; }
+        .answer-btn:hover { background: #764ba2; }
+        .answer-btn.show-btn { background: #666; }
+        .answer-btn.show-btn:hover { background: #444; }
+        .feedback { margin-top: 10px; font-weight: bold; min-height: 20px; }
+        .answer-box { margin-top: 15px; padding: 15px; background: #e8f5e9; border-left: 4px solid #4caf50; border-radius: 5px; display: none; line-height: 1.6; }
+        .answer-box.show { display: block; }
+        .mistake-box { background: #ffebee; border-left: 5px solid #f44336; padding: 15px; margin: 15px 0; border-radius: 5px; }
+        .mistake-box .wrong { color: #c62828; font-weight: bold; margin-bottom: 8px; }
+        .mistake-box .correct { color: #2e7d32; font-weight: bold; }
+        footer { background: #f5f5f5; padding: 20px; text-align: center; color: #666; border-top: 1px solid #ddd; }
+        @media (max-width: 768px) { .content { padding: 20px; } header h1 { font-size: 1.8em; } .button-group { flex-direction: column; } .answer-btn { width: 100%; } }
     </style>
 </head>
 <body>
@@ -234,7 +45,6 @@
         </header>
 
         <div class="content">
-            <!-- Introduction -->
             <div class="section">
                 <h2>Why Words Matter in Science</h2>
                 <p style="margin-bottom: 20px; color: #666; line-height: 1.8;">
@@ -246,11 +56,9 @@
                 </p>
             </div>
 
-            <!-- Common Word Pairs -->
             <div class="section">
-                <h2>Common Word Pairs That Students Confuse</h2>
+                <h2>Common Word Pairs to Master</h2>
 
-                <!-- Dissolve vs. Melt -->
                 <div class="definition-pair">
                     <h3>DISSOLVE vs. MELT</h3>
                     <p><strong>DISSOLVE</strong> = Disappear into a liquid (usually physical)</p>
@@ -259,52 +67,14 @@
                     <p class="example">Example: Ice melting in warm room | Result: Liquid</p>
                 </div>
 
-                <div class="exercise" style="background: #fff0f0; border: 2px solid #f44336;">
-                    <h3 style="color: #c62828;">Quick Practice:</h3>
-                    <div class="question">
-                        <div class="question-number">1. When you add salt to water, the salt _________ in the water (dissolves/melts)</div>
-                        <div class="answer-reveal">
-                            <button class="answer-btn" onclick="toggleAnswer(this)">Show Answer</button>
-                            <div class="answer-box">
-                                <strong>DISSOLVES</strong> — it mixes into the solution, not melts
-                            </div>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Evaporation vs. Boiling -->
                 <div class="definition-pair">
                     <h3>EVAPORATION vs. BOILING</h3>
                     <p><strong>EVAPORATION</strong> = Liquid turns to gas at temperatures below boiling point</p>
-                    <p class="example">Happens at the surface only | Slower process | Occurs naturally at room temperature</p>
+                    <p class="example">Happens at surface only | Slower process | Occurs naturally at room temperature</p>
                     <p style="margin-top: 10px;"><strong>BOILING</strong> = Liquid rapidly turns to gas at a specific temperature</p>
-                    <p class="example">Happens throughout the liquid (bubbles inside) | Faster process | Requires specific temperature threshold</p>
+                    <p class="example">Happens throughout the liquid (bubbles inside) | Faster process | Requires specific temperature</p>
                 </div>
 
-                <div class="exercise" style="background: #fff0f0; border: 2px solid #f44336;">
-                    <h3 style="color: #c62828;">Quick Practice:</h3>
-                    <div class="question">
-                        <div class="question-number">1. When a puddle slowly disappears on a sunny day, the water _________ (evaporates/boils)</div>
-                        <div class="answer-reveal">
-                            <button class="answer-btn" onclick="toggleAnswer(this)">Show Answer</button>
-                            <div class="answer-box">
-                                <strong>EVAPORATES</strong> — slow, at room temperature
-                            </div>
-                        </div>
-                    </div>
-
-                    <div class="question">
-                        <div class="question-number">2. When you heat water to 100°C, it _________ rapidly (evaporates/boils)</div>
-                        <div class="answer-reveal">
-                            <button class="answer-btn" onclick="toggleAnswer(this)">Show Answer</button>
-                            <div class="answer-box">
-                                <strong>BOILS</strong> — fast, with bubbles, at specific temperature
-                            </div>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Element vs. Compound vs. Mixture -->
                 <div class="definition-pair">
                     <h3>ELEMENT vs. COMPOUND vs. MIXTURE</h3>
                     <p><strong>ELEMENT</strong> = Pure substance made of ONE type of atom</p>
@@ -314,210 +84,103 @@
                     <p style="margin-top: 10px;"><strong>MIXTURE</strong> = TWO OR MORE substances physically combined</p>
                     <p class="example">Example: Saltwater, air, sand+salt | Each substance keeps its properties</p>
                 </div>
-
-                <div class="exercise" style="background: #fff0f0; border: 2px solid #f44336;">
-                    <h3 style="color: #c62828;">Quick Practice: Label each as ELEMENT (E), COMPOUND (C), or MIXTURE (M):</h3>
-                    <div class="question">
-                        <div class="question-number">1. Pure oxygen _____</div>
-                        <div class="answer-reveal">
-                            <button class="answer-btn" onclick="toggleAnswer(this)">Show Answer</button>
-                            <div class="answer-box"><strong>E</strong> — one type of atom</div>
-                        </div>
-                    </div>
-
-                    <div class="question">
-                        <div class="question-number">2. Carbon dioxide _____</div>
-                        <div class="answer-reveal">
-                            <button class="answer-btn" onclick="toggleAnswer(this)">Show Answer</button>
-                            <div class="answer-box"><strong>C</strong> — chemically bonded carbon + oxygen</div>
-                        </div>
-                    </div>
-
-                    <div class="question">
-                        <div class="question-number">3. Air _____</div>
-                        <div class="answer-reveal">
-                            <button class="answer-btn" onclick="toggleAnswer(this)">Show Answer</button>
-                            <div class="answer-box"><strong>M</strong> — nitrogen, oxygen, and other gases mixed</div>
-                        </div>
-                    </div>
-                </div>
             </div>
 
-            <!-- Rewriting Exercise -->
             <div class="section">
-                <h2>Practice Exercise: Rewrite with Correct Terminology</h2>
-
+                <h2>Practice: Rewrite with Correct Terminology</h2>
                 <div class="exercise">
                     <div class="question">
                         <div class="question-number">1. "Salt melts in water"</div>
-                        <div class="answer-reveal">
-                            <button class="answer-btn" onclick="toggleAnswer(this)">Show Answer</button>
-                            <div class="answer-box">
-                                <div class="rewrite-example">
-                                    <div class="wrong-text">❌ WRONG: Melting is a heat-driven state change, not mixing</div>
-                                    <div class="correct-text">✅ CORRECT: "Salt dissolves in water"</div>
-                                </div>
-                            </div>
+                        <div style="margin-bottom: 10px; color: #666;">What's wrong? _________</div>
+                        <input type="text" class="answer-input" placeholder="Explain the error">
+                        <div class="feedback"></div>
+                        <div class="button-group">
+                            <button class="answer-btn show-btn" onclick="showFullAnswer(event)">Show Answer</button>
+                        </div>
+                        <div class="answer-box">
+                            <div style="color: #c62828; margin-bottom: 10px;"><strong>❌ WRONG:</strong> "Melts in water" - Melting is a heat-driven state change, not mixing</div>
+                            <div style="color: #2e7d32;"><strong>✅ CORRECT:</strong> "Salt dissolves in water"</div>
                         </div>
                     </div>
 
                     <div class="question">
                         <div class="question-number">2. "The water boils away in the evaporation process"</div>
-                        <div class="answer-reveal">
-                            <button class="answer-btn" onclick="toggleAnswer(this)">Show Answer</button>
-                            <div class="answer-box">
-                                <div class="rewrite-example">
-                                    <div class="wrong-text">❌ WRONG: Boiling and evaporation are different processes</div>
-                                    <div class="correct-text">✅ CORRECT: "The water evaporates away" or "boils away if heated to 100°C"</div>
-                                </div>
-                            </div>
+                        <div style="margin-bottom: 10px; color: #666;">What's the issue? _________</div>
+                        <input type="text" class="answer-input" placeholder="Explain the error">
+                        <div class="feedback"></div>
+                        <div class="button-group">
+                            <button class="answer-btn show-btn" onclick="showFullAnswer(event)">Show Answer</button>
+                        </div>
+                        <div class="answer-box">
+                            <div style="color: #c62828; margin-bottom: 10px;"><strong>❌ WRONG:</strong> Boiling and evaporation are different processes</div>
+                            <div style="color: #2e7d32;"><strong>✅ CORRECT:</strong> "The water evaporates away" or "boils away if heated to 100°C"</div>
                         </div>
                     </div>
 
                     <div class="question">
                         <div class="question-number">3. "This mixture is a compound"</div>
-                        <div class="answer-reveal">
-                            <button class="answer-btn" onclick="toggleAnswer(this)">Show Answer</button>
-                            <div class="answer-box">
-                                <div class="rewrite-example">
-                                    <div class="wrong-text">❌ WRONG: Mixtures and compounds are different</div>
-                                    <div class="correct-text">✅ CORRECT: "This is a compound" (if elements chemically bonded) or "This is a mixture" (if physically mixed)</div>
-                                </div>
-                            </div>
+                        <div style="margin-bottom: 10px; color: #666;">Why is this wrong? _________</div>
+                        <input type="text" class="answer-input" placeholder="Explain the error">
+                        <div class="feedback"></div>
+                        <div class="button-group">
+                            <button class="answer-btn show-btn" onclick="showFullAnswer(event)">Show Answer</button>
                         </div>
-                    </div>
-
-                    <div class="question">
-                        <div class="question-number">4. "Physical reaction"</div>
-                        <div class="answer-reveal">
-                            <button class="answer-btn" onclick="toggleAnswer(this)">Show Answer</button>
-                            <div class="answer-box">
-                                <div class="rewrite-example">
-                                    <div class="wrong-text">❌ WRONG: Only chemical processes are "reactions"</div>
-                                    <div class="correct-text">✅ CORRECT: "Physical change"</div>
-                                </div>
-                            </div>
+                        <div class="answer-box">
+                            <div style="color: #c62828; margin-bottom: 10px;"><strong>❌ WRONG:</strong> Mixtures and compounds are different</div>
+                            <div style="color: #2e7d32;"><strong>✅ CORRECT:</strong> "This is a compound" (if elements chemically bonded) or "This is a mixture" (if physically mixed)</div>
                         </div>
                     </div>
                 </div>
             </div>
 
-            <!-- Common Mistakes -->
             <div class="section">
-                <h2>Common Mistakes and Corrections</h2>
-
-                <table>
-                    <tr>
-                        <th>Incorrect Statement</th>
-                        <th>Correct Statement</th>
-                        <th>Why</th>
-                    </tr>
-                    <tr>
-                        <td>"Salt melts in water"</td>
-                        <td>"Salt dissolves in water"</td>
-                        <td>Melting requires heat; dissolving is mixing</td>
-                    </tr>
-                    <tr>
-                        <td>"Water boils away"</td>
-                        <td>"Water evaporates"</td>
-                        <td>Boiling is at 100°C; evaporation is below that</td>
-                    </tr>
-                    <tr>
-                        <td>"A mixture of compounds"</td>
-                        <td>"A mixture of substances"</td>
-                        <td>Mixtures contain substances, not necessarily compounds</td>
-                    </tr>
-                    <tr>
-                        <td>"The element water"</td>
-                        <td>"The compound water"</td>
-                        <td>Water is H₂O (compound), not an element</td>
-                    </tr>
-                    <tr>
-                        <td>"Physical reaction"</td>
-                        <td>"Physical change"</td>
-                        <td>Only chemical processes are "reactions"</td>
-                    </tr>
-                </table>
-            </div>
-
-            <!-- Test Yourself -->
-            <div class="section">
-                <h2>Test Yourself: Identify the Error</h2>
-
+                <h2>Test Yourself</h2>
                 <div class="exercise">
                     <div class="question">
-                        <div class="question-number">Q1: A student writes: "Salt melts when you add it to water."</div>
-                        <div style="margin-bottom: 10px; color: #666;">What is the error?</div>
-                        <div class="answer-reveal">
-                            <button class="answer-btn" onclick="toggleAnswer(this)">Show Answer</button>
-                            <div class="answer-box">
-                                <strong>Error:</strong> "Melts" is incorrect. Salt dissolves, not melts. Melting requires direct heat.
-                            </div>
-                        </div>
-                    </div>
-
-                    <div class="question">
-                        <div class="question-number">Q2: Which sentence is scientifically correct?</div>
+                        <div class="question-number">Q1: Which uses correct scientific language?</div>
                         <div style="margin-bottom: 10px;">
                             <div style="margin: 8px 0;"><strong>A)</strong> "The water boiled away during evaporation"</div>
                             <div style="margin: 8px 0;"><strong>B)</strong> "The water evaporated away as we heated it"</div>
-                            <div style="margin: 8px 0;"><strong>C)</strong> "The salt dissolved and then evaporated"</div>
                         </div>
-                        <div class="answer-reveal">
-                            <button class="answer-btn" onclick="toggleAnswer(this)">Show Answer</button>
-                            <div class="answer-box">
-                                <strong>Answer: B ✓</strong><br>
-                                Boiling and evaporation are different. Sentence B correctly uses "evaporated."
-                            </div>
+                        <input type="text" class="answer-input" placeholder="A or B?">
+                        <div class="feedback"></div>
+                        <div class="button-group">
+                            <button class="answer-btn" onclick="checkAnswer(event)" data-answer="B">Check Answer</button>
+                            <button class="answer-btn show-btn" onclick="showFullAnswer(event)">Show Answer</button>
                         </div>
+                        <div class="answer-box"><strong>Answer: B ✓</strong><br>Boiling and evaporation are different. Sentence B correctly uses "evaporated."</div>
                     </div>
 
                     <div class="question">
-                        <div class="question-number">Q3: A student has saltwater and wants to separate them. They say: "I'll evaporate the mixture."</div>
-                        <div style="margin-bottom: 10px; color: #666;">Is this correct language?</div>
-                        <div class="answer-reveal">
-                            <button class="answer-btn" onclick="toggleAnswer(this)">Show Answer</button>
-                            <div class="answer-box">
-                                <strong>Partially correct.</strong> Better: "I'll evaporate the water from the mixture" (shows you know you're separating them).
-                            </div>
+                        <div class="question-number">Q2: "The element water" - What's the error?</div>
+                        <input type="text" class="answer-input" placeholder="ELEMENT or COMPOUND?">
+                        <div class="feedback"></div>
+                        <div class="button-group">
+                            <button class="answer-btn" onclick="checkAnswer(event)" data-answer="COMPOUND">Check Answer</button>
+                            <button class="answer-btn show-btn" onclick="showFullAnswer(event)">Show Answer</button>
                         </div>
+                        <div class="answer-box"><strong>Answer: COMPOUND ✓</strong><br>Water is H₂O (compound), not an element. Elements are pure substances of one atom type.</div>
                     </div>
                 </div>
             </div>
 
-            <!-- Saturated vs. Unsaturated -->
             <div class="section">
-                <h2>Additional Terminology: Saturated vs. Unsaturated</h2>
-
-                <div class="definition-pair">
-                    <h3>SATURATED SOLUTION</h3>
-                    <p>Contains as much dissolved substance as possible at that temperature</p>
-                    <p class="example">No more can dissolve (unless you heat it) | Crystals might form | Maximum concentration</p>
+                <h2>Common Mistakes to Avoid</h2>
+                <div class="mistake-box">
+                    <div class="wrong">❌ "Salt melts in water"</div>
+                    <div class="correct">✅ "Salt dissolves in water"</div>
                 </div>
-
-                <div class="definition-pair">
-                    <h3>UNSATURATED SOLUTION</h3>
-                    <p>Can still dissolve more substance</p>
-                    <p class="example">Has room for more solute | Not at maximum concentration | Keep adding and it will dissolve</p>
+                <div class="mistake-box">
+                    <div class="wrong">❌ "Water boils away"</div>
+                    <div class="correct">✅ "Water evaporates" or "boils if heated to 100°C"</div>
                 </div>
-
-                <div class="exercise" style="background: #fff0f0; border: 2px solid #f44336;">
-                    <h3 style="color: #c62828;">Quick Practice:</h3>
-                    <div class="question">
-                        <div class="question-number">1. You add salt to water and it all dissolves _____</div>
-                        <div class="answer-reveal">
-                            <button class="answer-btn" onclick="toggleAnswer(this)">Show Answer</button>
-                            <div class="answer-box"><strong>UNSATURATED</strong> — more could dissolve</div>
-                        </div>
-                    </div>
-
-                    <div class="question">
-                        <div class="question-number">2. You add salt and some remains undissolved at the bottom _____</div>
-                        <div class="answer-reveal">
-                            <button class="answer-btn" onclick="toggleAnswer(this)">Show Answer</button>
-                            <div class="answer-box"><strong>SATURATED</strong> — can't dissolve more</div>
-                        </div>
-                    </div>
+                <div class="mistake-box">
+                    <div class="wrong">❌ "This mixture is a compound"</div>
+                    <div class="correct">✅ "This is a compound" or "This is a mixture"</div>
+                </div>
+                <div class="mistake-box">
+                    <div class="wrong">❌ "Physical reaction"</div>
+                    <div class="correct">✅ "Physical change"</div>
                 </div>
             </div>
         </div>
@@ -529,10 +192,38 @@
     </div>
 
     <script>
-        function toggleAnswer(button) {
-            const answerBox = button.nextElementSibling;
-            answerBox.classList.toggle('show');
-            button.textContent = answerBox.classList.contains('show') ? 'Hide Answer' : 'Show Answer';
+        function checkAnswer(event) {
+            const button = event.target;
+            const question = button.closest('.question');
+            const userInput = question.querySelector('.answer-input').value.trim().toUpperCase();
+            const correctAnswer = button.getAttribute('data-answer').toUpperCase();
+            const feedback = question.querySelector('.feedback');
+
+            if (userInput === '') {
+                feedback.textContent = '⚠️ Please enter your answer first';
+                feedback.style.color = '#ff9800';
+            } else if (userInput === correctAnswer) {
+                feedback.textContent = '✅ Correct!';
+                feedback.style.color = '#4caf50';
+                feedback.style.fontWeight = 'bold';
+            } else {
+                feedback.textContent = `❌ Not quite. Correct answer is: ${correctAnswer}`;
+                feedback.style.color = '#f44336';
+            }
+        }
+
+        function showFullAnswer(event) {
+            const button = event.target;
+            const question = button.closest('.question');
+            const answerBox = question.querySelector('.answer-box');
+
+            if (answerBox.classList.contains('show')) {
+                answerBox.classList.remove('show');
+                button.textContent = 'Show Answer';
+            } else {
+                answerBox.classList.add('show');
+                button.textContent = 'Hide Answer';
+            }
         }
     </script>
 </body>

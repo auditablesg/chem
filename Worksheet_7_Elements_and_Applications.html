@@ -196,6 +196,135 @@
             </div>
 
             <div class="section">
+                <h2>Practice Exercise 3: Predicting Applications</h2>
+                <p style="margin-bottom: 20px; color: #666; line-height: 1.8;"><strong>Instructions:</strong> Given a property, predict what the element might be used for:</p>
+                <div class="exercise">
+                    <div class="question">
+                        <div class="question-number">Question 1: Predict the Element and Use</div>
+                        <p style="margin: 10px 0;"><strong>An element is a very good electrical conductor and can be drawn into wires.</strong></p>
+                        <p style="margin: 10px 0;">Which element is it?</p>
+                        <div style="margin-bottom: 10px;">
+                            <div style="margin: 8px 0;"><strong>A)</strong> Copper</div>
+                            <div style="margin: 8px 0;"><strong>B)</strong> Aluminum</div>
+                            <div style="margin: 8px 0;"><strong>C)</strong> Iron</div>
+                        </div>
+                        <input type="text" class="answer-input" placeholder="A, B, or C?">
+                        <div class="feedback"></div>
+                        <div class="button-group">
+                            <button class="answer-btn" onclick="checkAnswer(event)" data-answer="A">Check Answer</button>
+                            <button class="answer-btn show-btn" onclick="showFullAnswer(event)">Show Answer</button>
+                        </div>
+                        <div class="answer-box"><strong>Answer: A (Copper) ✓</strong><br>Copper is used for electrical wiring because it conducts electricity very well AND can be drawn into thin wires (ductile).</div>
+                    </div>
+
+                    <div class="question">
+                        <div class="question-number">Question 2: Predict the Element and Use</div>
+                        <p style="margin: 10px 0;"><strong>An element is very strong but dense and magnetic. What would it be used for?</strong></p>
+                        <div style="margin-bottom: 10px;">
+                            <div style="margin: 8px 0;"><strong>A)</strong> Gold (for jewelry)</div>
+                            <div style="margin: 8px 0;"><strong>B)</strong> Iron (for structures, nails, tools)</div>
+                            <div style="margin: 8px 0;"><strong>C)</strong> Aluminum (for aircraft)</div>
+                        </div>
+                        <input type="text" class="answer-input" placeholder="A, B, or C?">
+                        <div class="feedback"></div>
+                        <div class="button-group">
+                            <button class="answer-btn" onclick="checkAnswer(event)" data-answer="B">Check Answer</button>
+                            <button class="answer-btn show-btn" onclick="showFullAnswer(event)">Show Answer</button>
+                        </div>
+                        <div class="answer-box"><strong>Answer: B (Iron) ✓</strong><br>Iron is used for structures, bridges, nails, and tools because of its high strength. Its magnetic property is also useful for electromagnets and motors.</div>
+                    </div>
+
+                    <div class="question">
+                        <div class="question-number">Question 3: Predict the Element and Use</div>
+                        <p style="margin: 10px 0;"><strong>An element is shiny, does not corrode, and is an excellent conductor. What would it be used for?</strong></p>
+                        <div style="margin-bottom: 10px;">
+                            <div style="margin: 8px 0;"><strong>A)</strong> Gold (jewelry and circuit boards)</div>
+                            <div style="margin: 8px 0;"><strong>B)</strong> Mercury (thermometers)</div>
+                            <div style="margin: 8px 0;"><strong>C)</strong> Silver (jewelry and circuit boards)</div>
+                        </div>
+                        <input type="text" class="answer-input" placeholder="A, B, or C? (or multiple)">
+                        <div class="feedback"></div>
+                        <div class="button-group">
+                            <button class="answer-btn" onclick="checkMultiAnswer(event, ['A', 'C'])" data-answer="A">Check Answer</button>
+                            <button class="answer-btn show-btn" onclick="showFullAnswer(event)">Show Answer</button>
+                        </div>
+                        <div class="answer-box"><strong>Answer: A and C ✓</strong><br>Both Gold AND Silver fit this description. Gold is used for jewelry because it's beautiful and doesn't tarnish. Silver is the best electrical conductor and is used in high-end circuit boards and electronics. Both are also used in jewelry.</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="section">
+                <h2>Practice Exercise 4: Common Exam Questions</h2>
+                <p style="margin-bottom: 20px; color: #666; line-height: 1.8;"><strong>These are real exam-style questions. Test your knowledge!</strong></p>
+                <div class="exercise">
+                    <div class="question">
+                        <div class="question-number">Question 1: Copper vs. Aluminum for Wiring</div>
+                        <p style="margin: 10px 0;"><strong>Why is copper used for electrical wiring instead of aluminum?</strong></p>
+                        <div style="margin-bottom: 10px;">
+                            <div style="margin: 8px 0;"><strong>A)</strong> Copper is cheaper</div>
+                            <div style="margin: 8px 0;"><strong>B)</strong> Copper is a better electrical conductor</div>
+                            <div style="margin: 8px 0;"><strong>C)</strong> Copper is stronger</div>
+                            <div style="margin: 8px 0;"><strong>D)</strong> Copper is lighter</div>
+                        </div>
+                        <input type="text" class="answer-input" placeholder="A, B, C, or D?">
+                        <div class="feedback"></div>
+                        <div class="button-group">
+                            <button class="answer-btn" onclick="checkAnswer(event)" data-answer="B">Check Answer</button>
+                            <button class="answer-btn show-btn" onclick="showFullAnswer(event)">Show Answer</button>
+                        </div>
+                        <div class="answer-box"><strong>Answer: B ✓</strong><br>Copper conducts electricity better than aluminum, making it the ideal choice for electrical wiring. This is why residential and commercial buildings use copper wiring.</div>
+                    </div>
+
+                    <div class="question">
+                        <div class="question-number">Question 2: Aluminum for Aircraft</div>
+                        <p style="margin: 10px 0;"><strong>Why is aluminum used for aircraft instead of steel?</strong></p>
+                        <div style="margin-bottom: 10px;">
+                            <div style="margin: 8px 0;"><strong>A)</strong> Aluminum is stronger</div>
+                            <div style="margin: 8px 0;"><strong>B)</strong> Aluminum is more abundant</div>
+                            <div style="margin: 8px 0;"><strong>C)</strong> Aluminum is lighter and still strong</div>
+                            <div style="margin: 8px 0;"><strong>D)</strong> Aluminum is cheaper</div>
+                        </div>
+                        <input type="text" class="answer-input" placeholder="A, B, C, or D?">
+                        <div class="feedback"></div>
+                        <div class="button-group">
+                            <button class="answer-btn" onclick="checkAnswer(event)" data-answer="C">Check Answer</button>
+                            <button class="answer-btn show-btn" onclick="showFullAnswer(event)">Show Answer</button>
+                        </div>
+                        <div class="answer-box"><strong>Answer: C ✓</strong><br>Strength-to-weight ratio is crucial for aircraft. Aluminum is much lighter than steel while maintaining excellent strength. This reduces fuel consumption and allows planes to fly farther and faster.</div>
+                    </div>
+
+                    <div class="question">
+                        <div class="question-number">Question 3: Iron in Jewelry</div>
+                        <p style="margin: 10px 0;"><strong>Why can't you use iron for jewelry?</strong></p>
+                        <div style="margin-bottom: 10px;">
+                            <div style="margin: 8px 0;"><strong>A)</strong> Iron is magnetic</div>
+                            <div style="margin: 8px 0;"><strong>B)</strong> Iron corrodes and rusts easily</div>
+                            <div style="margin: 8px 0;"><strong>C)</strong> Iron is too expensive</div>
+                            <div style="margin: 8px 0;"><strong>D)</strong> Iron is too heavy</div>
+                        </div>
+                        <input type="text" class="answer-input" placeholder="A, B, C, or D?">
+                        <div class="feedback"></div>
+                        <div class="button-group">
+                            <button class="answer-btn" onclick="checkAnswer(event)" data-answer="B">Check Answer</button>
+                            <button class="answer-btn show-btn" onclick="showFullAnswer(event)">Show Answer</button>
+                        </div>
+                        <div class="answer-box"><strong>Answer: B ✓</strong><br>Iron oxidizes (rusts) when exposed to air and moisture. This makes it unsuitable for jewelry, which needs to look good for years. Gold, silver, and stainless steel don't rust, making them ideal for jewelry.</div>
+                    </div>
+
+                    <div class="question">
+                        <div class="question-number">Question 4: Zinc for Steel Protection</div>
+                        <p style="margin: 10px 0;"><strong>Why is zinc used to coat steel rather than aluminum?</strong></p>
+                        <input type="text" class="answer-input" placeholder="Explain your answer...">
+                        <div class="feedback"></div>
+                        <div class="button-group">
+                            <button class="answer-btn show-btn" onclick="showFullAnswer(event)">Show Answer</button>
+                        </div>
+                        <div class="answer-box"><strong>Answer:</strong><br>Zinc is more corrosion-resistant and provides a sacrificial layer that protects the steel underneath—a process called galvanizing. When zinc is exposed to air, it forms a protective oxide layer that prevents rust from spreading to the steel. While aluminum is also corrosion-resistant, zinc provides superior protection for steel applications.</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="section">
                 <h2>Quick Reference Table</h2>
                 <table>
                     <tr>
@@ -388,6 +517,25 @@
                 feedback.style.fontWeight = 'bold';
             } else {
                 feedback.textContent = `❌ Not quite. Correct answer is: ${correctAnswer}`;
+                feedback.style.color = '#f44336';
+            }
+        }
+
+        function checkMultiAnswer(event, acceptableAnswers) {
+            const button = event.target;
+            const question = button.closest('.question');
+            const userInput = question.querySelector('.answer-input').value.trim().toUpperCase();
+            const feedback = question.querySelector('.feedback');
+
+            if (userInput === '') {
+                feedback.textContent = '⚠️ Please enter your answer first';
+                feedback.style.color = '#ff9800';
+            } else if (acceptableAnswers.includes(userInput)) {
+                feedback.textContent = '✅ Correct!';
+                feedback.style.color = '#4caf50';
+                feedback.style.fontWeight = 'bold';
+            } else {
+                feedback.textContent = `❌ Not quite. Acceptable answers: ${acceptableAnswers.join(' or ')}`;
                 feedback.style.color = '#f44336';
             }
         }
